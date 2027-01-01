@@ -1,10 +1,10 @@
 # Caine Benoy
  
-Product Engineer at CRAV · Full-stack · LLM orchestration · Kochi, India
+Product Engineer at CRAV and Pauly Jr Pictures · Full-stack · LLM orchestration · Chalakudy, Kerala, India
  
-I build complete production systems in TypeScript and Python. At CRAV I'm the sole engineer behind a suite of in-house AI platforms for a film production company. I design the architecture, build in batches with an AI coding agent, review every generated change for correctness, security and maintainability, and test each build end to end in the browser before it ships.
+I build complete production systems in TypeScript and Python. I'm the only engineer at CRAV and Pauly Jr Pictures, behind seventeen in-house apps and sites since July 2026. I design the architecture, build in batches with an AI coding agent, review every generated change for correctness, security and maintainability, and test each build end to end in the browser before it ships.
  
-Most of my day-to-day work lives in private company repositories. The public projects below are my own.
+Most of my day-to-day work lives in private company repositories. The public projects below are my own. Case studies of both are on my portfolio: **[cainebenoy.vercel.app](https://cainebenoy.vercel.app)**
  
 ---
  
@@ -49,11 +49,11 @@ Most of my day-to-day work lives in private company repositories. The public pro
  
 ## Recognition
  
-Top Project, Figma Make-a-Thon · TinkerHub IndiaFOSS 2025 Scholar · SFLC.in Hackathon 2025 Finalist · 2nd Prize, IIC Ideathon · TinkerHub Campus Lead, 2025–26
+Top Project, Figma Make-a-thon · TinkerHub IndiaFOSS 2025 Scholar · SFLC.in Hackathon 2025 Finalist · 2nd Prize, IIC Ideathon · TinkerHub Campus Lead, 2025–26
  
 ---
  
 ## Contact
  
-[LinkedIn](https://linkedin.com/in/cainebenoy) · [X](https://x.com/caine_benoy) · [Instagram](https://instagram.com/caine_benoy) · cainebenoy@gmail.com
+[Portfolio](https://cainebenoy.vercel.app) · [LinkedIn](https://linkedin.com/in/cainebenoy) · [X](https://x.com/caine_benoy) · [Instagram](https://instagram.com/caine_benoy) · cainebenoy@gmail.com
  
